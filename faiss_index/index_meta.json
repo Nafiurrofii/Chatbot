@@ -1,0 +1,11 @@
+{
+  "dataset_files": [
+    "KTI 2026.pdf"
+  ],
+  "data_signature": "KTI 2026.pdf:2823410:1795080446.3747296",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "total_dokumen": 440,
+  "saved_at": "2026-12-12T14:06:11.958234"
+}

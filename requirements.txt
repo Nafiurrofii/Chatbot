@@ -1,0 +1,25 @@
+# ── Dependensi Chatbot Tanya-Jawab Panduan KTI Berbasis RAG-LLM ──
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Ekstraksi Dokumen PDF
+pymupdf>=1.24.0
+pypdf>=4.0.0
+
+# Backend Web API & UI
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# LLM & Kompatibilitas Ollama / OpenAI
+openai>=1.30.0
+python-dotenv>=1.0.0
+
+# Vector Store & Embedding (RAG)
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+
+# LangChain Components & Chunking
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
